@@ -1,0 +1,492 @@
+ INTRODUCTION TO C PROGRAMMING
+KEY POINTS, MCQs AND FILL IN THE BLANKS
+
+============================================================
+PART A — KEY POINTS
+============================================================
+
+1. INTRODUCTION TO C
+• C is a powerful, portable and elegantly structured programming language.
+• It combines features of a high-level language with elements of an assembler.
+• C is suitable for writing both system software and application packages.
+• C has been used for operating systems, compilers, linkers, word processors and utility packages.
+
+2. HISTORY OF C
+• C evolved from ALGOL, BCPL and B.
+• Dennis Ritchie developed C at Bell Laboratories in the USA in 1972.
+• ALGOL was developed in the early 1960s and introduced the concept of structured programming.
+• BCPL (Basic Combined Programming Language) was developed by Martin Richards in 1967, mainly for system software.
+• Ken Thomson created B in 1970 using many features of BCPL.
+• Earlier versions of UNIX were implemented using B.
+• BCPL and B were type-less languages.
+• C added data types and other powerful features.
+• Brian Kernighan and Dennis Ritchie published “The C Programming Language” in 1978.
+• ANSI adopted C in 1983 for standardisation.
+• ANSI C was approved in 1989 and is also referred to as C89.
+• C99 was announced in 1999.
+
+3. CHARACTERISTICS OF C
+• Highly structured language.
+• Uses features of high-level languages.
+• Supports bit-level operations.
+• Machine independent and highly portable.
+• Supports a variety of data types.
+• Provides a powerful set of operators.
+• Supports dynamic memory management using pointers.
+• Supports hierarchical and modular programming using functions.
+• Can be extended by adding functions to its library.
+
+4. SIMPLE C PROGRAM
+A simple program shown in the chapter is:
+
+#include<stdio.h>
+void main()
+{
+    printf("This is a sample C program\n");
+}
+
+Important points:
+• Every C program contains a function called main.
+• main is the starting point of the program.
+• #include <stdio.h> is a preprocessor directive.
+• It enables the program to interact with I/O units.
+• Curly brackets specify the beginning and end of the main function.
+• Curly brackets group statements together.
+• printf() is used to display output.
+
+5. KEY TERMS
+• Keyword: A special/reserved word reserved by C.
+• Data type: Refers to the structural format of data used in a program.
+• Primary data types: Data types supported by all C compilers.
+• Constant: A fixed value that cannot be changed during program execution.
+• Variable: A name assigned to a memory location for storing data.
+• Operator: A symbol that performs an operation on one or more values.
+• Control statements: Control the flow of execution of instructions.
+• Selection statements: Test a condition and change program flow when the condition is met.
+• Iterative statements: Repeat a set of statements for a specific number of times.
+• Jump control statements: Cause the program to jump from one location to another.
+• Array: A collection of different elements having a similar data type.
+• String: A character array in which each character is stored using one byte of memory.
+• Function: A set of statements used to perform a specific task.
+• Structure: A user-defined data type representing a group of data items of different types under one name.
+• Pointer: A variable that stores the address of another variable.
+• File: A collection of related data items stored on a disk.
+
+6. CONTROL STATEMENTS
+• Selection statements include statements used to make decisions.
+• Iterative statements repeat a block of statements.
+• Jump control statements transfer control from one part of a program to another.
+• Examples covered in the review material include if-else, switch, while, do-while, for, break and continue.
+
+7. ARRAYS AND STRINGS
+• An array stores elements having a similar data type.
+• A character array is known as a string.
+• Example of array declaration:
+  int marks[10];
+• Example of string declaration:
+  char employee[20];
+
+8. STRUCTURES
+• A structure is a user-defined data type.
+• It can represent a group of data items of different types under a single name.
+• The keyword used to declare a structure is struct.
+
+9. POINTERS
+• A pointer is a variable that stores the address of another variable.
+• The address operator is &.
+• The pointer declaration form shown in the MCQs is:
+  int *pointer;
+
+10. FILE HANDLING
+• File handling allows related data items to be stored on a disk.
+• fopen() is used to open a file.
+• fclose() is used to close a file.
+• fgetc() reads one character at a time from a file.
+• fscanf() and fgets() are also related to reading data from files.
+• Example shown in the review material:
+  f1 = fopen("file", "r");
+
+11. PRIME NUMBER PROGRAM
+• The chapter includes a program that displays prime numbers between 1 and 100.
+• A prime number is an integer greater than 1 that is divisible only by 1 and itself.
+
+============================================================
+PART B — MULTIPLE CHOICE QUESTIONS (MCQs)
+============================================================
+
+1. C is primarily described as which type of language?
+A. Assembly language
+B. General-purpose programming language
+C. Markup language
+D. Database language
+ANSWER: B
+
+2. Who developed C at Bell Laboratories in 1972?
+A. Martin Richards
+B. Ken Thomson
+C. Dennis Ritchie
+D. Brian Kernighan
+ANSWER: C
+
+3. C evolved from which languages?
+A. ALGOL, BCPL and B
+B. Java, C++ and Python
+C. FORTRAN, COBOL and Java
+D. Pascal, Python and B
+ANSWER: A
+
+4. Who developed BCPL?
+A. Dennis Ritchie
+B. Martin Richards
+C. Ken Thomson
+D. Brian Kernighan
+ANSWER: B
+
+5. In which year was B created by Ken Thomson?
+A. 1967
+B. 1970
+C. 1972
+D. 1978
+ANSWER: B
+
+6. Which operating system had earlier versions implemented using B?
+A. Windows
+B. Linux
+C. UNIX
+D. DOS
+ANSWER: C
+
+7. In which year was C developed?
+A. 1967
+B. 1970
+C. 1972
+D. 1983
+ANSWER: C
+
+8. In which year was “The C Programming Language” published?
+A. 1972
+B. 1978
+C. 1983
+D. 1989
+ANSWER: B
+
+9. Who published “The C Programming Language”?
+A. Dennis Ritchie and Martin Richards
+B. Brian Kernighan and Dennis Ritchie
+C. Ken Thomson and Dennis Ritchie
+D. Brian Kernighan and Ken Thomson
+ANSWER: B
+
+10. Which organisation adopted C for standardisation in 1983?
+A. IEEE
+B. ISO
+C. ANSI
+D. W3C
+ANSWER: C
+
+11. ANSI C was approved in:
+A. 1978
+B. 1983
+C. 1989
+D. 1999
+ANSWER: C
+
+12. C89 refers to:
+A. C version approved in 1989
+B. C version created in 1972
+C. C99 version
+D. B language
+ANSWER: A
+
+13. The newer version of C announced in 1999 is:
+A. C78
+B. C89
+C. C95
+D. C99
+ANSWER: D
+
+14. Which is a characteristic of C?
+A. It is highly structured
+B. It supports bit-level operations
+C. It is highly portable
+D. All of the above
+ANSWER: D
+
+15. C supports dynamic memory management through:
+A. Arrays
+B. Pointers
+C. Strings
+D. Keywords
+ANSWER: B
+
+16. Hierarchical and modular programming can be implemented with the help of:
+A. Functions
+B. Constants
+C. Operators
+D. Files
+ANSWER: A
+
+17. Every C program contains a function called:
+A. printf
+B. scanf
+C. main
+D. start
+ANSWER: C
+
+18. Which is a preprocessor directive?
+A. printf()
+B. #include <stdio.h>
+C. main()
+D. return
+ANSWER: B
+
+19. Which function is used to display output in the sample program?
+A. scanf()
+B. printf()
+C. fopen()
+D. fgetc()
+ANSWER: B
+
+20. Keywords are also known as:
+A. Variable words
+B. Reserved words
+C. Data words
+D. Library words
+ANSWER: B
+
+21. Which of the following is a keyword?
+A. void
+B. goto
+C. register
+D. All of the above
+ANSWER: D
+
+22. Which of the following correctly declares a constant?
+A. const int size = 10;
+B. const int size;
+C. int size;
+D. None of the above
+ANSWER: A
+
+23. What is the range of unsigned char?
+A. 0 to 255
+B. 0 to 4255
+C. -128 to 127
+D. None of the above
+ANSWER: A
+
+24. What is the range of short int given in the chapter?
+A. 0 to 65535
+B. -32768 to 32767
+C. -128 to 127
+D. 0 to 255
+ANSWER: B
+
+25. Which symbol performs the logical NOT operation?
+A. &
+B. !
+C. *
+D. %
+ANSWER: B
+
+26. Bit-manipulation operators are also known as:
+A. Bitwise operators
+B. Relational operators
+C. Logical operators
+D. Assignment operators
+ANSWER: A
+
+27. Which operator shifts data bits to the right?
+A. <<
+B. >>
+C. &&
+D. ||
+ANSWER: B
+
+28. Which operator is used for comparison between operands?
+A. Arithmetic operator
+B. Relational operator
+C. Assignment operator
+D. Bitwise operator
+ANSWER: B
+
+29. Which of the following is a control statement?
+A. While
+B. If else
+C. Break
+D. All of the above
+ANSWER: D
+
+30. Which statement is used to select from more than two choices?
+A. else-if
+B. Nested if-else
+C. switch
+D. None of the above
+ANSWER: C
+
+31. Which is NOT an iterative statement?
+A. while
+B. continue
+C. do while
+D. for
+ANSWER: B
+
+32. Which is the correct array declaration?
+A. int marks[10];
+B. int [10]marks;
+C. int marks[10]
+D. None of the above
+ANSWER: A
+
+33. Which is the correct string declaration?
+A. str employee[20];
+B. str [20]employee;
+C. char [20]employee;
+D. char employee[20];
+ANSWER: D
+
+34. Which of the following is a function in C?
+A. main
+B. printf
+C. scanf
+D. All are functions
+ANSWER: D
+
+35. Which keyword is used to declare a structure?
+A. default
+B. struct
+C. structure
+D. static
+ANSWER: B
+
+36. Which is the correct pointer declaration?
+A. int pointer*;
+B. int *pointer;
+C. int pointer*
+D. None of the above
+ANSWER: B
+
+37. Which operator is used as the address operator in C?
+A. &
+B. *
+C. ++
+D. None of the above
+ANSWER: A
+
+38. Which function is related to file handling?
+A. fopen
+B. fclose
+C. fgetc
+D. All of the above
+ANSWER: D
+
+39. Which is the correct form to open a file?
+A. f1 = fopen("file", "r");
+B. fopen = f1("file", "r");
+C. f1 = fopen("r", "file");
+D. fopen = f1("r", "file");
+ANSWER: A
+
+40. Which function reads only one character at a time from a C file?
+A. fscanf
+B. fgetc
+C. fgets
+D. None of the above
+ANSWER: B
+
+============================================================
+PART C — FILL IN THE BLANKS WITH ANSWERS
+============================================================
+
+1. C is a _______ language.
+ANSWER: general-purpose
+
+2. C was developed in _______ by _________.
+ANSWER: 1972; Dennis Ritchie
+
+3. ________, ________ and ________ are the basic building blocks of C.
+ANSWER: Character set, keywords and data types
+
+4. Keywords are also known as ________ words.
+ANSWER: reserved
+
+5. The total number of keywords available in C is ________.
+ANSWER: 32
+
+6. Constants are divided in ______ major categories.
+ANSWER: three
+
+7. A variable declared as long int occupies ___________ bytes of memory.
+ANSWER: 4
+
+8. A variable in C can be declared as float if it is within the range of ________ to __________.
+ANSWER: -3.4E38 to 3.4E38
+
+9. ________ assignment operator assigns the right hand side value of the expression to the left hand of the expression.
+ANSWER: Simple (=)
+
+10. The logical NOT operation is performed by _______ operator.
+ANSWER: !
+
+11. Bit-manipulation operators are also known as __________.
+ANSWER: bitwise operators
+
+12. The data bits are shifted to the right using _______ operator.
+ANSWER: >>
+
+13. ________ operators have highest priority.
+ANSWER: Arithmetic
+
+14. ________ operators have lowest priority.
+ANSWER: Comma
+
+15. The long double data type holds ________ bytes in the memory.
+ANSWER: 10
+
+16. Iterative statements include _______, ________ and ________ statements.
+ANSWER: while, do-while and for
+
+17. Jump control statements include _______ and ________ statements.
+ANSWER: break and continue
+
+18. An ________ is a collection of different elements having similar data type.
+ANSWER: array
+
+19. An array of character is known as _______.
+ANSWER: string
+
+20. __________ is a user-defined data type, which is used to represent a group of data items of different types under a single name.
+ANSWER: Structure
+
+21. Pointers are used to store only the ____________ of variables but not values.
+ANSWER: addresses
+
+============================================================
+QUICK EXAM REVISION
+============================================================
+
+Remember these facts:
+• C → developed by Dennis Ritchie → 1972 → Bell Laboratories.
+• C evolved from ALGOL, BCPL and B.
+• BCPL → Martin Richards → 1967.
+• B → Ken Thomson → 1970.
+• “The C Programming Language” → Brian Kernighan and Dennis Ritchie → 1978.
+• ANSI adopted C for standardisation → 1983.
+• ANSI C / C89 → 1989.
+• C99 → 1999.
+• main() → starting point of a C program.
+• #include <stdio.h> → preprocessor directive.
+• printf() → output.
+• Keyword → reserved word.
+• Constant → fixed value.
+• Variable → named memory location.
+• Array → collection of similar data types.
+• String → character array.
+• Function → set of statements for a specific task.
+• Structure → user-defined data type for different data types under one name.
+• Pointer → stores address of another variable.
+• & → address operator.
+• fopen() → open file.
+• fclose() → close file.
+• fgetc() → read one character from a file.
+• Prime number → integer greater than 1 divisible only by 1 and itself.
