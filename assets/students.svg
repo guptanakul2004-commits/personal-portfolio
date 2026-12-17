@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#173b72"/><stop offset="1" stop-color="#4b82c7"/></linearGradient></defs>
+<rect width="1200" height="700" fill="#eef3fa"/><rect y="410" width="1200" height="290" fill="url(#g)"/>
+<circle cx="930" cy="120" r="70" fill="#d7a928" opacity=".9"/>
+<rect x="150" y="245" width="900" height="190" rx="12" fill="white" stroke="#d7a928" stroke-width="8"/>
+<polygon points="100,245 600,100 1100,245" fill="#173b72"/>
+<rect x="250" y="300" width="90" height="135" fill="#dfe8f5"/><rect x="405" y="300" width="90" height="135" fill="#dfe8f5"/>
+<rect x="560" y="280" width="80" height="155" fill="#d7a928"/><rect x="705" y="300" width="90" height="135" fill="#dfe8f5"/><rect x="860" y="300" width="90" height="135" fill="#dfe8f5"/>
+<text x="600" y="550" text-anchor="middle" font-family="Arial" font-size="62" font-weight="700" fill="white">Student Community</text>
+<text x="600" y="610" text-anchor="middle" font-family="Arial" font-size="30" fill="#dce8fb">Students</text></svg>
