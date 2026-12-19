@@ -271,7 +271,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const bubble = document.createElement("div");
     bubble.className = "axon-bubble";
-    bubble.innerHTML = text.replace(/\n/g, "<br>");
+    bubble.textContent = text;
+    bubble.style.whiteSpace = "pre-wrap";
 
     msgDiv.appendChild(bubble);
     axonBody.appendChild(msgDiv);
@@ -346,17 +347,13 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
       }
 
+      const subject = document.getElementById("senderSubject").value.trim() || "Portfolio inquiry";
+      const body = 'Name: '+name+'\nEmail: '+email+'\n\n'+message;
+      window.location.href = 'mailto:guptanakul2004@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
       if (successAlert) {
+        successAlert.textContent = "Your email app should open with the draft. Please send it there; nothing has been sent yet.";
         successAlert.style.display = "block";
-        successAlert.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
-
-      // Reset form
-      contactForm.reset();
-
-      setTimeout(() => {
-        if (successAlert) successAlert.style.display = "none";
-      }, 7000);
     });
   }
 
