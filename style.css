@@ -2105,3 +2105,23 @@ textarea.form-control {
 }
 
 
+
+
+/* Keyboard accessibility: keep the skip link visible when focused. */
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2000;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #090d16;
+  font-weight: 700;
+  transform: translateY(-150%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+  outline: 3px solid #38bdf8;
+  outline-offset: 3px;
+}
