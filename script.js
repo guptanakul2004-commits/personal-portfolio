@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (typedTarget) {
     const phrases = [
       "Full-Stack Web Developer",
-      "MCA Student (Bundelkhand University)",
+      "MCA Graduate (Bundelkhand University)",
       "AI & Chatbot Builder",
       "Data Analyst & SQL Specialist",
       "Problem Solver (DSA & Algorithms)"
@@ -224,13 +224,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // RAG Knowledge Base Retrieval Engine
   const ragKnowledgeBase = {
-    bio: "Nakul Gupta is an MCA student (2024–2026) at Bundelkhand University, Jhansi. He is a full-stack web developer and aspiring data analyst specializing in React.js, Python, SQL, and AI application development.",
+    bio: "Nakul Gupta is an MCA graduate (2024–2026) from Bundelkhand University. He is a full-stack web developer and aspiring data analyst specializing in React.js, Python, SQL, and AI application development.",
     skills: "Nakul's core technical skills include:\n• Frontend: React.js, JavaScript (ES6+), HTML5, CSS3, Responsive UI\n• Backend & Languages: Python, Java, C, C++, REST APIs, Node.js\n• Data & Analytics: SQL (MySQL/SQLite), Power BI, Excel, Pandas, Matplotlib\n• Core CS: DSA, OOP, DBMS, Computer Networks, Machine Learning basics.",
     axon: "AXON is Nakul's flagship full-stack AI platform. Features include:\n• Glassmorphic React.js + Vite UI with space theme\n• Multi-format document text extraction (PDF, DOCX, TXT, CSV)\n• Stock market technical analysis engine (RSI-14, SMA-20/50, MACD)\n• Node.js / Express backend with JWT auth & SQLite.",
     projects: "Featured live projects (each with its own GitHub repository & live interface):\n1. AXON AI Platform (github.com/guptanakul2004-commits/axon-ai-chatbot)\n2. Smart Distribution & Retail Management Platform (github.com/guptanakul2004-commits/smart-distribution-platform)\n3. Bundelkhand University Web Portal (github.com/guptanakul2004-commits/COLLEGE-WEBSITE)\n4. Taekwondo Sports Platform (github.com/guptanakul2004-commits/sports-website)\n5. Typing Speed & Accuracy Benchmark (github.com/guptanakul2004-commits/typing-master)",
     notes: "Nakul's MCA notes and question papers are organized into 5 clean folders right on this page:\n• MCA 1st Sem: C Programming (Balagurusamy & Kanetkar books), Discrete Math (Units 1–4), COA, FCET, and PMC.\n• Semesters 2–4: Modular upload folders for DBMS, Java, AI/ML, and Project.\n• Previous Year Papers: Bundelkhand University exam papers from 2021 to 2025!\nYou can preview them directly on this page or download them as PDFs.",
-    contact: "You can reach Nakul directly:\n• Email: guptanakul2004@gmail.com\n• Phone: +91-9984790925\n• Location: Jhansi, Uttar Pradesh, India\n• Resume: Available for 1-click PDF download on this site!",
-    education: "Nakul is pursuing his Master of Computer Applications (MCA) at Bundelkhand University, Jhansi (2024–2026). Prior to this, he completed his Bachelor of Science (B.Sc.) at Bundelkhand University (2021–2024)."
+    contact: "You can reach Nakul directly:\n• Email: guptanakul2004@gmail.com\n• Phone: +91-9984790925\n• Location: Gurgaon, Haryana, India\n• Resume: Available for 1-click PDF download on this site!",
+    education: "Nakul completed his Master of Computer Applications (MCA) at Bundelkhand University (2024–2026). Prior to this, he completed his Bachelor of Science (B.Sc.) at Bundelkhand University (2021–2024)."
   };
 
   const getRagResponse = query => {
